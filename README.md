@@ -65,6 +65,18 @@ I am a **Full Stack Developer** specializing in AI-integrated applications, high
 
 ---
 
+## 📊 SYSTEM PERFORMANCE (STREAK)
+
+<div align="center">
+  <a href="https://git.io/streak-stats">
+    <img src="https://streak-stats.demolab.com/?user=Sid13SST&theme=dark&background=05070C&fire=BD00FF&ring=3178C6&currStreakNum=BD00FF&currStreakLabel=ffffff&sideNums=ffffff&sideLabels=ffffff&dates=3178C6&hide_border=true" alt="GitHub Streak" />
+  </a>
+</div>
+
+<br />
+
+---
+
 ## 🚀 ACTIVE SHIPS (MAJOR PROJECTS)
 
 ### 🛡️ **Gradonix** — LLM Quality & Alignment Infrastructure
