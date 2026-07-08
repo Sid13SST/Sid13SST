@@ -68,8 +68,11 @@ I am a **Full Stack Developer** specializing in AI-integrated applications, high
 ## 📊 SYSTEM PERFORMANCE (STREAK)
 
 <div align="center">
-  <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com/?user=Sid13SST&theme=dark&background=05070C&fire=BD00FF&ring=3178C6&currStreakNum=BD00FF&currStreakLabel=ffffff&sideNums=ffffff&sideLabels=ffffff&dates=3178C6&hide_border=true" alt="GitHub Streak" />
+  <a href="https://github.com/Sid13SST">
+    <img src="https://img.shields.io/badge/Total_Contributions-3,106-05070C?style=for-the-badge&logo=github&logoColor=BD00FF&labelColor=05070C&color=05070C" alt="Total Contributions" />
+  </a>
+  <a href="https://github.com/Sid13SST">
+    <img src="https://img.shields.io/badge/Longest_Streak-21_Days-05070C?style=for-the-badge&logo=github&logoColor=3178C6&labelColor=05070C&color=05070C" alt="Max Streak" />
   </a>
 </div>
 
