@@ -100,9 +100,8 @@ An edge-oriented proxy and logging system serving as an ultra-fast routing middl
 
 ## 🧩 MORE BUILDS
 
-| | | |
-| :-- | :-- | :-- |
 | [**VoiceBench**](https://github.com/Sid13SST/VoiceBench)<br />Voice-agent eval harness for Hindi, English and code-switched callers | [**FrictaAI**](https://github.com/Sid13SST/FrictaAI)<br />AI UX testing platform that simulates real user behavior | [**QueryFlow**](https://github.com/Sid13SST/QueryFlow)<br />Distributed search typeahead with caching and consistent hashing |
+| :-- | :-- | :-- |
 | [**JobDock**](https://github.com/Sid13SST/JobDock)<br />Durable job queue: retries, backoff, crash recovery | [**ShipSafe**](https://github.com/Sid13SST/ShipSafe)<br />DevSecOps CI with security gates that catch seeded vulnerabilities | [**Nebula**](https://github.com/Sid13SST/Nebula)<br />Autonomous browser agent on Gemini and Playwright |
 
 ---
