@@ -30,7 +30,7 @@ F = {
 "P":"11110 10001 10001 11110 10000 10000 10000","V":"10001 10001 10001 10001 01010 01010 00100",
 "X":"10001 01010 00100 00100 00100 01010 10001","J":"00111 00010 00010 00010 00010 10010 01100",
 "Z":"11111 00001 00010 00100 01000 10000 11111","Q":"01110 10001 10001 10001 10101 10010 01101",
-"-":"00000 00000 00000 11111 00000 00000 00000","/":"00001 00001 00010 00100 01000 10000 10000",
+".":"00000 00000 00000 00000 00000 00110 00110","_":"00000 00000 00000 00000 00000 00000 11111","&":"01100 10010 10100 01000 10101 10010 01101","+":"00000 00100 00100 11111 00100 00100 00000",">":"10000 01000 00100 00010 00100 01000 10000",":":"00000 00110 00110 00000 00110 00110 00000","#":"01010 01010 11111 01010 11111 01010 01010","'":"00100 00100 01000 00000 00000 00000 00000","-":"00000 00000 00000 11111 00000 00000 00000","/":"00001 00001 00010 00100 01000 10000 10000",
 }
 
 def text(s, x, y, px, fill, extra=""):
@@ -92,59 +92,52 @@ def main():
     print(f"total={total} current={cur} longest={longest} year={year_total}")
 
     BG, PU, BL, DIM, WH = "#05070C", "#BD00FF", "#3178C6", "#5b6275", "#E6E9F2"
-    W, H = 800, 240
+    W, H = 800, 262
     s = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" shape-rendering="crispEdges">',
          '<style>@keyframes tw{0%,100%{opacity:.15}50%{opacity:1}}@keyframes fl{0%{transform:translateY(0)}50%{transform:translateY(-4px)}100%{transform:translateY(0)}}'
-         '@keyframes bl{0%,49%{opacity:1}50%,100%{opacity:0}}@keyframes pop{0%{transform:scale(.6);opacity:0}100%{transform:scale(1);opacity:1}}</style>',
+         '@keyframes bl{0%,49%{opacity:1}50%,100%{opacity:0}}@keyframes pop{0%{transform:scale(.6);opacity:0}100%{transform:scale(1);opacity:1}}'
+         '@keyframes up{0%{opacity:0;transform:translateY(6px)}100%{opacity:1;transform:translateY(0)}}</style>',
          f'<rect width="{W}" height="{H}" fill="{BG}"/>',
          f'<rect x="4" y="4" width="{W-8}" height="{H-8}" fill="none" stroke="{PU}" stroke-width="4"/>',
          f'<rect x="12" y="12" width="{W-24}" height="{H-24}" fill="none" stroke="{BL}" stroke-width="2"/>']
-    for i in range(26):  # twinkling stars
-        x, y = (i * 97) % (W - 40) + 20, (i * 53) % 40 + 18
+    for i in range(22):
+        x, y = (i * 97) % (W - 40) + 20, (i * 53) % 24 + 16
         s.append(f'<rect x="{x}" y="{y}" width="4" height="4" fill="{WH}" style="animation:tw {1.2+(i%5)*.4}s steps(2) {i*.13}s infinite"/>')
-    s.append(text("PLAYER STATS", 30, 36, 3, PU))
+    s.append(text("PLAYER STATS", 28, 26, 3, PU))
     cols = [("COMMITS", f"{total:,}", PU, "ALL TIME"), ("STREAK", f"{cur}", BL, "DAYS NOW"), ("BEST", f"{longest}", "#00E5A0", "DAYS EVER")]
-    cw = (W - 60) // 3
+    cw = (W - 56) // 3
     for i, (lab, val, col, sub) in enumerate(cols):
-        x0 = 30 + i * cw
-        s.append(f'<g style="transform-origin:{x0}px 120px;animation:pop .5s steps(5) {i*.25}s both">')
-        s.append(f'<rect x="{x0}" y="70" width="{cw-16}" height="130" fill="#0b0f1a" stroke="{col}" stroke-width="3"/>')
-        s.append(text(lab, x0 + 14, 82, 3, DIM))
-        px = 7 if width(val, 7) < cw - 50 else 5
-        s.append(text(val, x0 + 14, 116, px, col))
-        s.append(text(sub, x0 + 14, 174, 2, DIM))
+        x0 = 28 + i * cw
+        s.append(f'<g style="transform-origin:{x0}px 80px;animation:pop .5s steps(5) {i*.25}s both">')
+        s.append(f'<rect x="{x0}" y="54" width="{cw-14}" height="86" fill="#0b0f1a" stroke="{col}" stroke-width="3"/>')
+        s.append(text(lab, x0 + 12, 64, 2, DIM))
+        s.append(text(val, x0 + 12, 86, 5, col))
+        s.append(text(sub, x0 + 12, 124, 2, DIM))
         s.append("</g>")
-    # pixel flame next to streak
-    fx, fy = 30 + cw + cw - 16 - 52, 84
+    fx, fy = 28 + cw + cw - 14 - 44, 66
     flame = ["000100","001110","011110","011111","111111","110111","011110"]
-    s.append(f'<g style="animation:fl .6s steps(2) infinite">')
+    s.append('<g style="animation:fl .6s steps(2) infinite">')
     for r, row in enumerate(flame):
         for c, v in enumerate(row):
             if v == "1":
                 col = "#FFD23F" if (r >= 4 and 1 <= c <= 4) else "#FF6A00"
-                s.append(f'<rect x="{fx+c*6}" y="{fy+r*6}" width="6" height="6" fill="{col}"/>')
+                s.append(f'<rect x="{fx+c*5}" y="{fy+r*5}" width="5" height="5" fill="{col}"/>')
     s.append("</g>")
-    s.append(f'<rect x="{W-44}" y="{H-34}" width="12" height="12" fill="{PU}" style="animation:bl 1s steps(1) infinite"/>')
-    s.append(text(f"UPDATED {today.isoformat()}", 30, H - 26, 2, DIM))
-    s.append("</svg>")
-    open("assets/stats.svg", "w").write("".join(s))
-
-    # heatmap: last 26 weeks, pixel blocks that pop in column by column
-    start = today - dt.timedelta(days=today.weekday() + 1 + 37 * 7)  # sunday-aligned
+    # heatmap: last 52 weeks inside the same card
+    nw, pitch, cs = 52, 14, 11
+    start = today - dt.timedelta(days=today.weekday() + 1 + (nw - 1) * 7)
     pal = ["#121726", "#4a1566", "#8a1db3", BL, PU]
-    hw, hh, cell, gap = 800, 124, 20, 6
-    h = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{hw}" height="{hh}" viewBox="0 0 {hw} {hh}" shape-rendering="crispEdges">',
-         '<style>@keyframes up{0%{opacity:0;transform:translateY(8px)}100%{opacity:1;transform:translateY(0)}}</style>',
-         f'<rect width="{hw}" height="{hh}" fill="{BG}"/>']
-    for wk in range(38):
+    for wk in range(nw):
         for dow in range(7):
             d = start + dt.timedelta(days=wk * 7 + dow)
             if d > today:
                 continue
             lvl = days.get(d.isoformat(), (0, 0))[1]
-            h.append(f'<rect x="{14+wk*(cell+gap-6)}" y="{10+dow*(cell-6)}" width="{cell-8}" height="{cell-8}" fill="{pal[lvl]}" style="animation:up .4s steps(4) {wk*.06:.2f}s both"/>')
-    h.append("</svg>")
-    open("assets/heatmap.svg", "w").write("".join(h))
+            s.append(f'<rect x="{28+wk*pitch}" y="{152+dow*pitch}" width="{cs}" height="{cs}" fill="{pal[lvl]}" style="animation:up .4s steps(4) {wk*.05:.2f}s both"/>')
+    s.append(f'<rect x="{W-40}" y="26" width="10" height="10" fill="{PU}" style="animation:bl 1s steps(1) infinite"/>')
+    s.append(text(f"UPDATED {today.isoformat()}", W - 60 - width(f"UPDATED {today.isoformat()}", 2), 28, 2, DIM))
+    s.append("</svg>")
+    open("assets/stats.svg", "w").write("".join(s))
 
 if __name__ == "__main__":
     main()

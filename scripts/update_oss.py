@@ -23,9 +23,9 @@ rows.sort(key=lambda r: r[1], reverse=True)
 rows.sort(key=lambda r: r[0])
 nm = sum(1 for r in rows if r[5]); no = len(rows) - nm
 lines = [f"**{nm} merged / {no} open** pull requests to other projects (auto-updated)", "", "| | Project | Change |", "| :-: | :-- | :-- |"]
-for _, _, repo, n, title, merged, link in rows[:8]:
+for _, _, repo, n, title, merged, link in rows[:5]:
     t = title.replace("|", "/")
-    t = t if len(t) <= 70 else t[:67].rstrip() + "..."
+    t = t if len(t) <= 62 else t[:59].rstrip() + "..."
     lines.append(f"| {'🟣' if merged else '🟢'} | [{repo}#{n}]({link}) | {t} |")
 block = "\n".join(lines)
 s = open("README.md", encoding="utf-8").read()
