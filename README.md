@@ -65,15 +65,12 @@ I am a **Full Stack Developer** specializing in AI-integrated applications, high
 
 ---
 
-## 📊 SYSTEM PERFORMANCE (STREAK)
+## 📊 PLAYER STATS
 
 <div align="center">
-  <a href="https://github.com/Sid13SST">
-    <img src="https://img.shields.io/badge/Total_Contributions-3,106-05070C?style=for-the-badge&logo=github&logoColor=BD00FF&labelColor=05070C&color=05070C" alt="Total Contributions" />
-  </a>
-  <a href="https://github.com/Sid13SST">
-    <img src="https://img.shields.io/badge/Longest_Streak-21_Days-05070C?style=for-the-badge&logo=github&logoColor=3178C6&labelColor=05070C&color=05070C" alt="Max Streak" />
-  </a>
+  <img src="assets/stats.svg" width="100%" alt="Total commits and contribution streak" />
+  <br />
+  <img src="assets/heatmap.svg" width="100%" alt="Last 26 weeks of contributions" />
 </div>
 
 <br />
@@ -111,6 +108,38 @@ An edge-oriented proxy and logging system serving as an ultra-fast routing middl
 
 ---
 
+## 🧩 MORE BUILDS
+
+| | | |
+| :-- | :-- | :-- |
+| [**VoiceBench**](https://github.com/Sid13SST/VoiceBench)<br />Voice-agent eval harness for Hindi, English and code-switched callers | [**FrictaAI**](https://github.com/Sid13SST/FrictaAI)<br />AI UX testing platform that simulates real user behavior | [**QueryFlow**](https://github.com/Sid13SST/QueryFlow)<br />Distributed search typeahead with caching and consistent hashing |
+| [**JobDock**](https://github.com/Sid13SST/JobDock)<br />Durable job queue: retries, backoff, crash recovery | [**ShipSafe**](https://github.com/Sid13SST/ShipSafe)<br />DevSecOps CI with security gates that catch seeded vulnerabilities | [**Nebula**](https://github.com/Sid13SST/Nebula)<br />Autonomous browser agent on Gemini and Playwright |
+
+<br />
+
+---
+
+## 🌍 OPEN SOURCE
+
+<!--OSS:START-->
+**1 merged / 10 open** pull requests to other projects (auto-updated)
+
+| | Project | Change |
+| :-: | :-- | :-- |
+| 🟣 | [huggingface/sentence-transformers#4408](https://github.com/huggingface/sentence-transformers/pull/4408) | [fix] Accept a plain dict as duplicates_dict in ParaphraseMiningEva... |
+| 🟢 | [Delgan/loguru#1567](https://github.com/Delgan/loguru/pull/1567) | Fix chained exceptions missing when the exception is falsy |
+| 🟢 | [sveltejs/svelte#19574](https://github.com/sveltejs/svelte/pull/19574) | fix: don't re-run effects in an outgoing {#if} branch while the new... |
+| 🟢 | [privatenumber/tsx#881](https://github.com/privatenumber/tsx/pull/881) | fix(cache): scan the disk cache for expired entries once per time unit |
+| 🟢 | [pandas-dev/pandas#72592](https://github.com/pandas-dev/pandas/pull/72592) | BUG: fix np.all/np.any on PyArrow-backed arrays |
+| 🟢 | [mlcommons/endpoints#562](https://github.com/mlcommons/endpoints/pull/562) | test: make CLI audit dispatch checks independent of QPS noise |
+| 🟢 | [langfuse/langfuse-python#2136](https://github.com/langfuse/langfuse-python/pull/2136) | fix(client): don't double the slash after a base_url with a trailin... |
+| 🟢 | [theskumar/python-dotenv#756](https://github.com/theskumar/python-dotenv/pull/756) | Report the right line for unparsable statements after blank lines |
+<!--OSS:END-->
+
+<br />
+
+---
+
 ## 🔗 TERMINAL CONNECTIONS
 
 | Network Interface | Host Address / Endpoint | Status |
@@ -132,3 +161,4 @@ An edge-oriented proxy and logging system serving as an ultra-fast routing middl
 <div align="center">
   <sub>⚡ SYSTEM METRICS: FULLY OPERATIONAL // SECURE CONSOLE ACCESS GRANTED </sub>
 </div>
+
