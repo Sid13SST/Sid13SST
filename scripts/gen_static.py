@@ -25,16 +25,18 @@ def save(name, s):
     open(f"assets/{name}", "w").write("".join(s))
 
 # ---- hero (centered pixel banner) ----
-W, H = 800, 232
+W, H = 800, 270
 s = head(W, H); frame(s, W, H); stars(s, W, 16, 30, 18)
 def cx(t, sc):
     return (W - width(t, sc)) // 2
 s.append(text("SIDDHANT", cx("SIDDHANT", 8), 34, 8, WH)); s.append(text("PRASAD", cx("PRASAD", 8), 106, 8, PU))
 s.append(text("FULL STACK + AI ENGINEER", cx("FULL STACK + AI ENGINEER", 3), 168, 3, BL))
-sub = "BENGALURU // SCALER SST"
-sx = cx(sub, 2) - 10
-s.append(text(sub, sx, 198, 2, DIM))
-s.append(f'<rect x="{sx+width(sub,2)+10}" y="198" width="10" height="14" fill="{GR}" style="animation:bl 1s steps(1) infinite"/>')
+l1 = "SCALER SCHOOL OF TECHNOLOGY // BENGALURU"
+l2 = "BITS PILANI"
+s.append(text(l1, cx(l1, 2), 204, 2, DIM))
+sx = cx(l2, 2) - 10
+s.append(text(l2, sx, 230, 2, DIM))
+s.append(f'<rect x="{sx+width(l2,2)+10}" y="230" width="10" height="14" fill="{GR}" style="animation:bl 1s steps(1) infinite"/>')
 save("hero.svg", s)
 
 # ---- section headers ----
