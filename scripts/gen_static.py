@@ -24,32 +24,17 @@ def save(name, s):
     s.append("</svg>")
     open(f"assets/{name}", "w").write("".join(s))
 
-# ---- hero with pixel-art portrait (slot x=28..220, y=24..216, 64x64 source at 3px) ----
-from PIL import Image
-W, H = 800, 240
+# ---- hero (centered pixel banner) ----
+W, H = 800, 200
 s = head(W, H); frame(s, W, H); stars(s, W, 16, 30, 18)
-PX, PY, K = 28, 24, 3
-s.append("<!--PFP:START-->")
-s.append(f'<rect x="{PX-4}" y="{PY-4}" width="{64*K+8}" height="{64*K+8}" fill="#0b0f1a" stroke="{GR}" stroke-width="4"/>')
-img = Image.open("assets/pfp_64.png").convert("RGBA")
-for y in range(64):
-    x = 0
-    while x < 64:
-        r, g, b, a = img.getpixel((x, y))
-        if a < 128:
-            x += 1; continue
-        x2 = x + 1
-        while x2 < 64 and img.getpixel((x2, y)) == (r, g, b, a):
-            x2 += 1
-        s.append(f'<rect x="{PX+x*K}" y="{PY+y*K}" width="{(x2-x)*K}" height="{K}" fill="#{r:02x}{g:02x}{b:02x}"/>')
-        x = x2
-s.append(f'<rect x="{PX+64*K-10}" y="{PY+64*K-10}" width="10" height="10" fill="{GR}" style="animation:bl 1s steps(1) infinite"/>')
-s.append("<!--PFP:END-->")
-tx = 250
-s.append(text("SIDDHANT", tx, 40, 8, WH)); s.append(text("PRASAD", tx, 100, 8, PU))
-s.append(text("FULL STACK + AI ENGINEER", tx, 164, 3, BL))
-s.append(text("BENGALURU // SCALER SST", tx, 196, 2, DIM))
-s.append(f'<rect x="{tx+width("BENGALURU // SCALER SST",2)+10}" y="196" width="10" height="14" fill="{GR}" style="animation:bl 1s steps(1) infinite"/>')
+def cx(t, sc):
+    return (W - width(t, sc)) // 2
+s.append(text("SIDDHANT", cx("SIDDHANT", 8), 36, 8, WH)); s.append(text("PRASAD", cx("PRASAD", 8), 96, 8, PU))
+s.append(text("FULL STACK + AI ENGINEER", cx("FULL STACK + AI ENGINEER", 3), 150, 3, BL))
+sub = "BENGALURU // SCALER SST"
+sx = cx(sub, 2) - 10
+s.append(text(sub, sx, 176, 2, DIM))
+s.append(f'<rect x="{sx+width(sub,2)+10}" y="176" width="10" height="14" fill="{GR}" style="animation:bl 1s steps(1) infinite"/>')
 save("hero.svg", s)
 
 # ---- section headers ----
