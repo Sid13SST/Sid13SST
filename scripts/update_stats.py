@@ -112,7 +112,7 @@ def main():
         s.append(text(lab, x0 + 14, 82, 3, DIM))
         px = 7 if width(val, 7) < cw - 50 else 5
         s.append(text(val, x0 + 14, 116, px, col))
-        s.append(text(sub, x0 + 14, 184, 2, DIM))
+        s.append(text(sub, x0 + 14, 174, 2, DIM))
         s.append("</g>")
     # pixel flame next to streak
     fx, fy = 30 + cw + cw - 16 - 52, 84
@@ -130,19 +130,19 @@ def main():
     open("assets/stats.svg", "w").write("".join(s))
 
     # heatmap: last 26 weeks, pixel blocks that pop in column by column
-    start = today - dt.timedelta(days=today.weekday() + 1 + 25 * 7)  # sunday-aligned
+    start = today - dt.timedelta(days=today.weekday() + 1 + 37 * 7)  # sunday-aligned
     pal = ["#121726", "#4a1566", "#8a1db3", BL, PU]
-    hw, hh, cell, gap = 800, 150, 20, 6
+    hw, hh, cell, gap = 800, 124, 20, 6
     h = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{hw}" height="{hh}" viewBox="0 0 {hw} {hh}" shape-rendering="crispEdges">',
          '<style>@keyframes up{0%{opacity:0;transform:translateY(8px)}100%{opacity:1;transform:translateY(0)}}</style>',
          f'<rect width="{hw}" height="{hh}" fill="{BG}"/>']
-    for wk in range(26):
+    for wk in range(38):
         for dow in range(7):
             d = start + dt.timedelta(days=wk * 7 + dow)
             if d > today:
                 continue
             lvl = days.get(d.isoformat(), (0, 0))[1]
-            h.append(f'<rect x="{14+wk*(cell+gap-6)}" y="{8+dow*(cell-6)}" width="{cell-8}" height="{cell-8}" fill="{pal[lvl]}" style="animation:up .4s steps(4) {wk*.06:.2f}s both"/>')
+            h.append(f'<rect x="{14+wk*(cell+gap-6)}" y="{10+dow*(cell-6)}" width="{cell-8}" height="{cell-8}" fill="{pal[lvl]}" style="animation:up .4s steps(4) {wk*.06:.2f}s both"/>')
     h.append("</svg>")
     open("assets/heatmap.svg", "w").write("".join(h))
 

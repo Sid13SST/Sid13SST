@@ -8,8 +8,6 @@
   <img src="assets/typing.svg" width="100%" alt="System Terminal Typing" />
 </div>
 
-<br />
-
 ---
 
 ## ⚡ EXECUTIVE SUMMARY
@@ -19,8 +17,6 @@ I am a **Full Stack Developer** specializing in AI-integrated applications, high
 - 📍 **Operational Base:** Bengaluru, India
 - 🎓 **Institutional Training:** Scaler School of Technology
 - 🚀 **Current Focus:** AI-integrated system design, Edge runtimes, and Orchestrating Multi-Agent Networks.
-
-<br />
 
 ---
 
@@ -61,8 +57,6 @@ I am a **Full Stack Developer** specializing in AI-integrated applications, high
   </tr>
 </table>
 
-<br />
-
 ---
 
 ## 📊 PLAYER STATS
@@ -70,10 +64,8 @@ I am a **Full Stack Developer** specializing in AI-integrated applications, high
 <div align="center">
   <img src="assets/stats.svg" width="100%" alt="Total commits and contribution streak" />
   <br />
-  <img src="assets/heatmap.svg" width="100%" alt="Last 26 weeks of contributions" />
+  <img src="assets/heatmap.svg" width="100%" alt="Last 38 weeks of contributions" />
 </div>
-
-<br />
 
 ---
 
@@ -104,8 +96,6 @@ An edge-oriented proxy and logging system serving as an ultra-fast routing middl
   <img src="assets/fricta.svg" width="100%" alt="Fricta Gateway Flow" />
 </div>
 
-<br />
-
 ---
 
 ## 🧩 MORE BUILDS
@@ -114,8 +104,6 @@ An edge-oriented proxy and logging system serving as an ultra-fast routing middl
 | :-- | :-- | :-- |
 | [**VoiceBench**](https://github.com/Sid13SST/VoiceBench)<br />Voice-agent eval harness for Hindi, English and code-switched callers | [**FrictaAI**](https://github.com/Sid13SST/FrictaAI)<br />AI UX testing platform that simulates real user behavior | [**QueryFlow**](https://github.com/Sid13SST/QueryFlow)<br />Distributed search typeahead with caching and consistent hashing |
 | [**JobDock**](https://github.com/Sid13SST/JobDock)<br />Durable job queue: retries, backoff, crash recovery | [**ShipSafe**](https://github.com/Sid13SST/ShipSafe)<br />DevSecOps CI with security gates that catch seeded vulnerabilities | [**Nebula**](https://github.com/Sid13SST/Nebula)<br />Autonomous browser agent on Gemini and Playwright |
-
-<br />
 
 ---
 
@@ -136,8 +124,6 @@ An edge-oriented proxy and logging system serving as an ultra-fast routing middl
 | 🟢 | [theskumar/python-dotenv#756](https://github.com/theskumar/python-dotenv/pull/756) | Report the right line for unparsable statements after blank lines |
 <!--OSS:END-->
 
-<br />
-
 ---
 
 ## 🔗 TERMINAL CONNECTIONS
@@ -149,8 +135,6 @@ An edge-oriented proxy and logging system serving as an ultra-fast routing middl
 | 🐦 **Transmission Node (X)** | [x.com/prasad_sid61519](https://x.com/prasad_sid61519) | `ACTIVE` |
 | 📸 **Visual Feed (Instagram)** | [instagram.com/siddlovescoding](https://instagram.com/siddlovescoding) | `STANDBY` |
 | 📧 **Direct Protocol (Email)** | `siddhant.24bcs10255@sst.scaler.com` | `SECURE` |
-
-<br />
 
 ---
 
