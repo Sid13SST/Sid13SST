@@ -69,7 +69,7 @@ def parse(page):
     return days
 
 def main():
-    today = dt.date.today()
+    today = dt.datetime.now(dt.timezone(dt.timedelta(hours=5, minutes=30))).date()
     days = {}
     for y in range(START_YEAR, today.year + 1):
         days.update(parse(fetch_year(y)))
