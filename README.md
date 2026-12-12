@@ -16,15 +16,15 @@
 <img src="assets/h_oss.svg" width="100%" alt="Open source" />
 
 <!--OSS:START-->
-**3 merged / 13 open** pull requests to other projects (auto-updated)
+**3 merged / 12 open** pull requests to other projects (auto-updated)
 
 | | Project | Change |
 | :-: | :-- | :-- |
 | 🟣 | [Priyanshu-byte-coder/devtrack#4106](https://github.com/Priyanshu-byte-coder/devtrack/pull/4106) | fix(api): validate Discord test route input and return prop... |
 | 🟣 | [Delgan/loguru#1567](https://github.com/Delgan/loguru/pull/1567) | Fix chained exceptions missing when the exception is falsy |
 | 🟣 | [huggingface/sentence-transformers#4408](https://github.com/huggingface/sentence-transformers/pull/4408) | [fix] Accept a plain dict as duplicates_dict in ParaphraseM... |
-| 🟢 | [pandas-dev/pandas#72592](https://github.com/pandas-dev/pandas/pull/72592) | BUG: fix np.all/np.any on PyArrow-backed arrays |
-| 🟢 | [celery/celery#11215](https://github.com/celery/celery/pull/11215) | Resolve buffered results when ResultSet waits (#11196) |
+| 🟢 | [joke2k/faker#2590](https://github.com/joke2k/faker/pull/2590) | Preserve None values in fake.json dict schemas |
+| 🟢 | [BerriAI/litellm#56810](https://github.com/BerriAI/litellm/pull/56810) | fix(anthropic): keep thinking requests on chat for non-Open... |
 <!--OSS:END-->
 
 <img src="assets/h_connect.svg" width="100%" alt="Connect" />
