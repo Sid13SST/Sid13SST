@@ -24,7 +24,7 @@
 | 🟣 | [Delgan/loguru#1567](https://github.com/Delgan/loguru/pull/1567) | Fix chained exceptions missing when the exception is falsy |
 | 🟣 | [huggingface/sentence-transformers#4408](https://github.com/huggingface/sentence-transformers/pull/4408) | [fix] Accept a plain dict as duplicates_dict in ParaphraseM... |
 | 🟢 | [pandas-dev/pandas#72592](https://github.com/pandas-dev/pandas/pull/72592) | BUG: fix np.all/np.any on PyArrow-backed arrays |
-| 🟢 | [safetensors/safetensors#950](https://github.com/safetensors/safetensors/pull/950) | fix(python): reject bool indices in get_slice instead of re... |
+| 🟢 | [celery/celery#11215](https://github.com/celery/celery/pull/11215) | Resolve buffered results when ResultSet waits (#11196) |
 <!--OSS:END-->
 
 <img src="assets/h_connect.svg" width="100%" alt="Connect" />
