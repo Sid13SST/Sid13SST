@@ -16,15 +16,15 @@
 <img src="assets/h_oss.svg" width="100%" alt="Open source" />
 
 <!--OSS:START-->
-**4 merged / 10 open** pull requests to other projects (auto-updated)
+**5 merged / 8 open** pull requests to other projects (auto-updated)
 
 | | Project | Change |
 | :-: | :-- | :-- |
+| 🟣 | [pandas-dev/pandas#72592](https://github.com/pandas-dev/pandas/pull/72592) | BUG: fix np.all/np.any on PyArrow-backed arrays |
 | 🟣 | [sveltejs/svelte#19574](https://github.com/sveltejs/svelte/pull/19574) | fix: don't re-run effects in an outgoing {#if} branch while... |
 | 🟣 | [Priyanshu-byte-coder/devtrack#4106](https://github.com/Priyanshu-byte-coder/devtrack/pull/4106) | fix(api): validate Discord test route input and return prop... |
 | 🟣 | [Delgan/loguru#1567](https://github.com/Delgan/loguru/pull/1567) | Fix chained exceptions missing when the exception is falsy |
 | 🟣 | [huggingface/sentence-transformers#4408](https://github.com/huggingface/sentence-transformers/pull/4408) | [fix] Accept a plain dict as duplicates_dict in ParaphraseM... |
-| 🟢 | [celery/celery#11215](https://github.com/celery/celery/pull/11215) | Resolve buffered results when ResultSet waits (#11196) |
 <!--OSS:END-->
 
 <img src="assets/h_connect.svg" width="100%" alt="Connect" />
