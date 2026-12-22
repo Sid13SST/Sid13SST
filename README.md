@@ -16,7 +16,7 @@
 <img src="assets/h_oss.svg" width="100%" alt="Open source" />
 
 <!--OSS:START-->
-**5 merged / 11 open** pull requests to other projects (auto-updated)
+**5 merged / 12 open** pull requests to other projects (auto-updated)
 
 | | Project | Change |
 | :-: | :-- | :-- |
