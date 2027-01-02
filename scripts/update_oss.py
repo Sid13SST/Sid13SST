@@ -6,7 +6,7 @@ USER = "Sid13SST"
 SKIP = (
     "KnightKnight27/",
     "anushkabhansalii/",
-    "Priyanshu-byte-coder/devtrack/",
+    "Priyanshu-byte-coder/devtrack",
     "adityakumarsingh0002-max/",
 )
 # merged fixes that shipped in a release, noted on their row
